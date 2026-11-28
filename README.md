@@ -1,7 +1,7 @@
 # 🐍 Python Study Repository
 
 > Python 기초 문법부터 데이터 분석, GUI, 이미지 메타데이터(EXIF) 처리, Streamlit 기반 실전 프로젝트까지 단계별로 학습하고 실습한 코드를 모아둔 저장소입니다.  
-> 학습 과정과 상세한 이론 설명은 **[raycho-dev 기술 블로그](https://raycho-dev.tistory.com/)**에 함께 연재되어 있습니다.
+> 학습 과정과 상세한 이론 설명은 **[선경선향아빠 블로그](https://skshpapa80.github.io/)**에 함께 연재되어 있습니다.
 
 ---
 
@@ -126,13 +126,13 @@ python exif_Tag/exif_photo_auto.py
 
 | 카테고리 | 주제 / 글 제목 | 블로그 링크 |
 | :--- | :--- | :--- |
-| **Python 기초** | Python 소개 및 환경 | [포스팅 보기](https://raycho-dev.tistory.com/70) |
-| **Python 기초** | Python 공부하면서 만들어본 기초 소스 | [포스팅 보기](https://raycho-dev.tistory.com/118) |
-| **개발 환경** | Google Drive Colab 설정 및 활용 가이드 | [포스팅 보기](https://raycho-dev.tistory.com/74) |
-| **GUI** | Python GUI 라이브러리 Tkinter 활용법 | [포스팅 보기](https://raycho-dev.tistory.com/77) |
-| **이미지/EXIF** | Image info / EXIF tag 정보 읽어오기 | [포스팅 보기](https://raycho-dev.tistory.com/72) |
-| **이미지/EXIF** | EXIF 정보를 활용하여 날짜별 사진 자동 분류 | [포스팅 보기](https://raycho-dev.tistory.com/181) |
-| **빌딩 관리기 (1)** | 빌딩 관리 시스템 구축 가이드 개요 | [포스팅 보기](https://raycho-dev.tistory.com/168) |
-| **빌딩 관리기 (2)** | SQLite DB 연동 및 입주사 정보 CRUD 구현 | [포스팅 보기](https://raycho-dev.tistory.com/169) |
-| **빌딩 관리기 (3)** | Pandas로 관리비·공과금 자동 계산 및 임대 수익 분석 | [포스팅 보기](https://raycho-dev.tistory.com/170) |
-| **빌딩 관리기 (4)** | Streamlit으로 10분 만에 웹 대시보드 완성하기 | [포스팅 보기](https://raycho-dev.tistory.com/171) |
+| **Python 기초** | Python 소개 및 환경 | [포스팅 보기](https://skshpapa80.github.io/2017/03/16/Python-info/) |
+| **Python 기초** | Python 공부하면서 만들어본 기초 소스 | [포스팅 보기](https://skshpapa80.github.io/2017/08/03/Python-basic/) |
+| **개발 환경** | Google Drive Colab 설정 및 활용 가이드 | [포스팅 보기](https://skshpapa80.github.io/2021/06/17/Python-Colab/) |
+| **GUI** | Python GUI 라이브러리 Tkinter 활용법 | [포스팅 보기]() |
+| **이미지/EXIF** | Image info / EXIF tag 정보 읽어오기 | [포스팅 보기](https://skshpapa80.github.io/2025/11/16/python-exif-tag/) |
+| **이미지/EXIF** | EXIF 정보를 활용하여 날짜별 사진 자동 분류 | [포스팅 보기]() |
+| **빌딩 관리기 (1)** | 빌딩 관리 시스템 구축 가이드 개요 | [포스팅 보기]() |
+| **빌딩 관리기 (2)** | SQLite DB 연동 및 입주사 정보 CRUD 구현 | [포스팅 보기]() |
+| **빌딩 관리기 (3)** | Pandas로 관리비·공과금 자동 계산 및 임대 수익 분석 | [포스팅 보기]() |
+| **빌딩 관리기 (4)** | Streamlit으로 10분 만에 웹 대시보드 완성하기 | [포스팅 보기]() |
