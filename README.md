@@ -129,10 +129,10 @@ python exif_Tag/exif_photo_auto.py
 | **Python 기초** | Python 소개 및 환경 | [포스팅 보기](https://skshpapa80.github.io/2017/03/16/Python-info/) |
 | **Python 기초** | Python 공부하면서 만들어본 기초 소스 | [포스팅 보기](https://skshpapa80.github.io/2017/08/03/Python-basic/) |
 | **개발 환경** | Google Drive Colab 설정 및 활용 가이드 | [포스팅 보기](https://skshpapa80.github.io/2021/06/17/Python-Colab/) |
-| **GUI** | Python GUI 라이브러리 Tkinter 활용법 | [포스팅 보기]() |
+| **GUI** | Python GUI 라이브러리 Tkinter 활용법 | [포스팅 보기](https://skshpapa80.github.io/2022/03/28/Python-Gui02/) |
 | **이미지/EXIF** | Image info / EXIF tag 정보 읽어오기 | [포스팅 보기](https://skshpapa80.github.io/2025/11/16/python-exif-tag/) |
-| **이미지/EXIF** | EXIF 정보를 활용하여 날짜별 사진 자동 분류 | [포스팅 보기]() |
-| **빌딩 관리기 (1)** | 빌딩 관리 시스템 구축 가이드 개요 | [포스팅 보기]() |
-| **빌딩 관리기 (2)** | SQLite DB 연동 및 입주사 정보 CRUD 구현 | [포스팅 보기]() |
-| **빌딩 관리기 (3)** | Pandas로 관리비·공과금 자동 계산 및 임대 수익 분석 | [포스팅 보기]() |
-| **빌딩 관리기 (4)** | Streamlit으로 10분 만에 웹 대시보드 완성하기 | [포스팅 보기]() |
+| **이미지/EXIF** | EXIF 정보를 활용하여 날짜별 사진 자동 분류 | [포스팅 보기](https://skshpapa80.github.io/2026/09/26/python-photofile/) |
+| **빌딩 관리기 (1)** | 빌딩 관리 시스템 구축 가이드 개요 | [포스팅 보기](https://skshpapa80.github.io/2026/08/14/python-lecture-1/) |
+| **빌딩 관리기 (2)** | SQLite DB 연동 및 입주사 정보 CRUD 구현 | [포스팅 보기](https://skshpapa80.github.io/2026/08/15/python-lecture-2/) |
+| **빌딩 관리기 (3)** | Pandas로 관리비·공과금 자동 계산 및 임대 수익 분석 | [포스팅 보기](https://skshpapa80.github.io/2026/08/16/python-lecture-3/) |
+| **빌딩 관리기 (4)** | Streamlit으로 10분 만에 웹 대시보드 완성하기 | [포스팅 보기](https://skshpapa80.github.io/2026/08/17/python-lecture-4/) |
